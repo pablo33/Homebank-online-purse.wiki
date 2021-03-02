@@ -2,7 +2,9 @@
 
 Hi, this is a django app to manage your HomeBank wallet/purse expenses.  
 
-I write it for me and my wife after trying several ways.  
+I write it for me and my wife after trying several ways to annotate our expenses and store them at HomeBank app.  
+
+You can read more about HomeBank app here: [http://homebank.free.fr/en/index.php](http://homebank.free.fr/en/index.php)
 
 ## Filosophy
 Write down, easy and fast, your daily expenses and export them periodically to your HomeBank account via CSV.  
