@@ -22,7 +22,7 @@ Shows/hide exported expenses.
 Activate/deactivate purses.  
 Export to CSV.  
 
-## Deploy your own service
+## Deploy your own service or try my home-server.
 Yes, you have to have a running Django service or setup one.  
 
 Not used to django? You are welcome to test/use my home server. Of course there is no guarantee, I'll have it as long as I use it. I do manual backups of the database once a month.
