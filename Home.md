@@ -7,7 +7,7 @@ I write it for me and my wife after trying several ways to annotate our expenses
 You can read more about HomeBank app here: [http://homebank.free.fr/en/index.php](http://homebank.free.fr/en/index.php)
 
 ## Filosophy
-Write down, easy and fast, your daily expenses and export them periodically to your HomeBank account via CSV.  
+Write down, anywhere, easy and fast, your daily expenses and export them periodically to your HomeBank account via CSV.  
 
 That's it.  
 
@@ -15,17 +15,17 @@ That's it.
 Multiuser.  
 Self service user management.  
 Multi purses/accounts.  
-Multicoloured purses.  
+Coloured purses.  
 Shows your purse/account balance.  
 Adds an image to the expense.  
 Shows/hide exported expenses.  
-Active/deactivate purses.  
+Activate/deactivate purses.  
 Export to CSV.  
 
 ## Deploy your own service
 Yes, you have to have a running Django service or setup one.  
 
-Not used to django? You are welcome to test/use my home server. Of course there is no guarantee, but may think that I am the first interested in having it running.
+Not used to django? You are welcome to test/use my home server. Of course there is no guarantee, I'll have it as long as I use it. I do manual backups of the database once a month.
 
 Try it at http://proyectos33.ddns.net:8000/purse/ 
 
@@ -36,12 +36,16 @@ You can close the purse, activate or deactivate them. In most of cases you will 
 
 You can add more than one purse.  
 
-Annotate your expenses, check the box if it is an incoming or positive transaction, otherwise amounts are always negative.  
+Annotate your expenses, they are always negative (expenses), but remember checking the box if it is an incoming or positive transaction, otherwise amounts are always negative.  
+Did you fail your annotation? you can modify it, until it is exported.  
+
+Want to have a look to your exported expenses? Activate "showing exported expenses"  
 
 Images are always resized to a width of 800px.  
 
+You are done and want to export data to your HomeBank account?  
 Export your expenses to a CSV file when you are ready. Exporting a CSV file marks expenses as exported and you will not be able to modify or delete them later.  
 
-I'll implement some kind of retention policy to delete old transactions an images.  
+I'll implement some kind of retention policy to delete old transactions an images. So it makes no sense to store images and expenses forever.  
 
 Remember, this app just make your expenses annotations become easier.  
