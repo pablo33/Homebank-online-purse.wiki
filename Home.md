@@ -21,13 +21,14 @@ Adds an image to the expense.
 Shows/hide exported expenses.  
 Activate/deactivate purses.  
 Export to CSV.  
+Multilingual ready. (English defatult, spanish)  
 
 ## Deploy your own service or try my home-server.
-Yes, you have to have a running Django service or setup one.  
+Yes, you need a running Django service or setup one and deploy this app.
 
-Not used to django? You are welcome to test/use my home server. Of course there is no guarantee, I'll have it as long as I use it. I do manual backups of the database once a month.
+Not used to django? You are welcome to test/use my home server. Of course there is no guarantee, I'll have it running as long as I use it. I do manual backups of the database once a month.  
 
-Try it at http://proyectos33.ddns.net:8000/purse/ 
+Try it at [http://proyectos33.ddns.net:8000/purse/](http://proyectos33.ddns.net:8000/purse/) 
 
 ## How it Works
 Once logged in, you are shown your purses or your expenses page to start annotating.  
@@ -46,6 +47,6 @@ Images are always resized to a width of 800px.
 You are done and want to export data to your HomeBank account?  
 Export your expenses to a CSV file when you are ready. Exporting a CSV file marks expenses as exported and you will not be able to modify or delete them later.  
 
-I'll implement some kind of retention policy to delete old transactions an images. So it makes no sense to store images and expenses forever.  
+I'll implement some kind of retention policy to delete old transactions and images. So it makes no sense to store images and expenses forever.  
 
-Remember, this app just make your expenses annotations become easier.  
+Remember, this app just make your expenses annotations become easier to export them to your HomeBank app.  
