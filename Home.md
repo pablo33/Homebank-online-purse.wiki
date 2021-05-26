@@ -47,6 +47,6 @@ Images are always resized to a width of 800px.
 You are done and want to export data to your HomeBank account?  
 Export your expenses to a CSV file when you are ready. Exporting a CSV file marks expenses as exported and you will not be able to modify or delete them later.  
 
-I'll implement some kind of retention policy to delete old transactions and images. So it makes no sense to store images and expenses forever.  
+A retention policy is implemented to delete old transactions and images. So it makes no sense to store images and expenses forever.  
 
 Remember, this app just make your expenses annotations become easier to export them to your HomeBank app.  
