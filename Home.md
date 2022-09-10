@@ -28,7 +28,7 @@ Yes, you need a running Django service or setup one and deploy this app.
 
 Not used to django? You are welcome to test/use my home server. Of course there is no guarantee, I'll have it running as long as I use it. I do manual backups of the database once a month.  
 
-Try it at [http://proyectos33.ddns.net:8000/purse/](http://proyectos33.ddns.net:8000/purse/) 
+Try it at [http://proyectos33.ddns.net/purse/](http://proyectos33.ddns.net/purse/) 
 
 ## How it Works
 Once logged in, you are shown your purses or your expenses page to start annotating.  
